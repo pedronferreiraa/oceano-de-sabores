@@ -78,10 +78,10 @@ const Header = () => {
               className="flex items-center space-x-2 text-gray-700 hover:text-[#1a5f7a] transition-colors"
             >
               <img 
-                src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/7imm2w83_%C3%ADcone%20wpp.png"
+                src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/z3c10okw_%C3%ADcone%20wpp.png"
                 alt="WhatsApp"
-                className="h-5 w-5"
-                style={{ imageRendering: 'auto' }}
+                className="h-[1em] w-[1em] inline-block"
+                style={{ filter: 'brightness(0) saturate(100%) invert(45%) sepia(8%) saturate(456%) hue-rotate(169deg) brightness(94%) contrast(87%)' }}
               />
               <span className="text-sm font-medium">(21) 96727-1489</span>
             </a>
@@ -161,10 +161,10 @@ const Header = () => {
                 className="flex items-center justify-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#1a5f7a]"
               >
                 <img 
-                  src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/7imm2w83_%C3%ADcone%20wpp.png"
+                  src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/z3c10okw_%C3%ADcone%20wpp.png"
                   alt="WhatsApp"
-                  className="h-5 w-5"
-                  style={{ imageRendering: 'auto' }}
+                  className="h-[1em] w-[1em] inline-block"
+                  style={{ filter: 'brightness(0) saturate(100%) invert(45%) sepia(8%) saturate(456%) hue-rotate(169deg) brightness(94%) contrast(87%)' }}
                 />
                 <span className="text-sm font-medium">(21) 96727-1489</span>
               </a>
