@@ -31,7 +31,7 @@ const Header = () => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
           ? 'bg-white/95 backdrop-blur-md shadow-lg'
-          : 'bg-white'
+          : 'bg-gradient-to-b from-[#1a5f7a]/0 via-[#1a5f7a]/[0.10] via-[#1a5f7a]/[0.20] to-[#1a5f7a]/[0.30] bg-white'
       }`}
     >
       <div className="container mx-auto px-4">
@@ -41,7 +41,8 @@ const Header = () => {
             <img
               src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/81jda67r_Logo%20circular%20oceano%20de%20sabores%20%28sem%20fundo%29"
               alt="Oceano de Sabores"
-              className="h-14 w-14 transition-transform duration-300 group-hover:scale-110"
+              className="h-16 w-16 transition-transform duration-300 group-hover:scale-110"
+              style={{ imageRendering: 'auto' }}
             />
             <div className="hidden md:block">
               <h1 className="text-xl font-bold text-[#1a5f7a] leading-tight">
@@ -79,7 +80,8 @@ const Header = () => {
               <img 
                 src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/7imm2w83_%C3%ADcone%20wpp.png"
                 alt="WhatsApp"
-                className="h-4 w-4"
+                className="h-5 w-5"
+                style={{ imageRendering: 'auto' }}
               />
               <span className="text-sm font-medium">(21) 96727-1489</span>
             </a>
@@ -161,7 +163,8 @@ const Header = () => {
                 <img 
                   src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/7imm2w83_%C3%ADcone%20wpp.png"
                   alt="WhatsApp"
-                  className="h-4 w-4"
+                  className="h-5 w-5"
+                  style={{ imageRendering: 'auto' }}
                 />
                 <span className="text-sm font-medium">(21) 96727-1489</span>
               </a>
