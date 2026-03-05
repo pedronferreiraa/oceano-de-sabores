@@ -31,7 +31,7 @@ const Header = () => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
           ? 'bg-white/95 backdrop-blur-md shadow-lg'
-          : 'bg-gradient-to-b from-white/80 via-white/40 to-transparent'
+          : 'bg-gradient-to-b from-white/32 via-white/16 to-transparent'
       }`}
       style={!isScrolled ? { height: '140px' } : {}}
     >
@@ -46,7 +46,7 @@ const Header = () => {
             />
             <div className="hidden md:block">
               <h1 className="text-xl font-bold text-[#1a5f7a] leading-tight">
-                Oceano de Sabores
+                Oceano <span className="whitespace-nowrap">de Sabores</span>
               </h1>
               <p className="text-xs text-gray-600">Confeitaria Artesanal</p>
             </div>
@@ -104,43 +104,50 @@ const Header = () => {
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className="lg:hidden py-4 border-t border-gray-200 bg-white/95 backdrop-blur-md">
-            <nav className="flex flex-col space-y-2">
-              {navigation.map((item) => (
-                <Link
-                  key={item.path}
-                  to={item.path}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className={`px-4 py-3 rounded-lg text-sm font-medium transition-all ${
-                    isActive(item.path)
-                      ? 'text-[#1a5f7a] bg-[#1a5f7a]/10'
-                      : 'text-gray-700 hover:bg-gray-100'
-                  }`}
-                >
-                  {item.name}
-                </Link>
-              ))}
-              <div className="pt-4 border-t border-gray-200 space-y-3">
-                <a
-                  href="https://wa.me/5521967271489"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#1a5f7a]"
-                >
-                  <Phone className="h-4 w-4" />
-                  <span className="text-sm font-medium">(21) 96727-1489</span>
-                </a>
-                <Link
-                  to="/contato"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="block"
-                >
-                  <Button className="w-full bg-[#d4a747] hover:bg-[#c49636] text-white">
-                    <ShoppingBag className="h-4 w-4 mr-2" />
-                    Fazer Pedido
-                  </Button>
-                </Link>
-              </div>
+            <nav className="flex justify-center space-x-4 mb-4">
+              <Link
+                to="/"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className={`px-6 py-3 rounded-lg text-sm font-medium transition-all ${
+                  isActive('/')
+                    ? 'text-[#1a5f7a] bg-[#1a5f7a]/10'
+                    : 'text-gray-700 hover:bg-gray-100'
+                }`}
+              >
+                Início
+              </Link>
+              <Link
+                to="/contato"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className={`px-6 py-3 rounded-lg text-sm font-medium transition-all ${
+                  isActive('/contato')
+                    ? 'text-[#1a5f7a] bg-[#1a5f7a]/10'
+                    : 'text-gray-700 hover:bg-gray-100'
+                }`}
+              >
+                Contato
+              </Link>
             </nav>
+            <div className="px-4 pt-4 border-t border-gray-200 space-y-3">
+              <a
+                href="https://wa.me/5521967271489"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#1a5f7a]"
+              >
+                <Phone className="h-4 w-4" />
+                <span className="text-sm font-medium">(21) 96727-1489</span>
+              </a>
+              <a
+                href="https://instagram.com/umoceanodesabores"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#1a5f7a]"
+              >
+                <Instagram className="h-4 w-4" />
+                <span className="text-sm font-medium">@umoceanodesabores</span>
+              </a>
+            </div>
           </div>
         )}
       </div>

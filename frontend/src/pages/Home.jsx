@@ -67,34 +67,18 @@ const Home = () => {
               <span className="text-sm text-white font-medium">Um oceano de sabores</span>
             </div>
 
-            {/* Seashell Icon - Golden with thin lines, positioned above "Bem-vindo" */}
+            {/* Seashell Icon - Using uploaded golden seashell image */}
             <div className="relative mb-6">
-              <svg
-                className="w-20 h-20 mx-auto text-[#d4a747] opacity-90"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="0.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M14.5 2H9.5L3 14h18L14.5 2z" />
-                <path d="M12 2v20" />
-                <path d="M3 14l4.5 8h9l4.5-8" />
-                <path d="M7.5 6L3 14" />
-                <path d="M16.5 6L21 14" />
-                <path d="M9.5 2L7.5 6" />
-                <path d="M14.5 2L16.5 6" />
-                <path d="M5.5 18L3 14" />
-                <path d="M18.5 18L21 14" />
-                <path d="M7.5 22L7.5 18" />
-                <path d="M16.5 22L16.5 18" />
-              </svg>
+              <img
+                src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/jh91smul_concha%20fundo%20transparente.png"
+                alt="Concha decorativa"
+                className="w-20 h-20 mx-auto opacity-90"
+              />
             </div>
 
             <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight">
               Bem-vindo ao
-              <span className="block text-[#d4a747] mt-2">Oceano de Sabores</span>
+              <span className="block text-[#d4a747] mt-2">Oceano <span className="whitespace-nowrap">de Sabores</span></span>
             </h1>
 
             <p className="text-xl md:text-2xl text-gray-200 max-w-2xl mx-auto leading-relaxed">

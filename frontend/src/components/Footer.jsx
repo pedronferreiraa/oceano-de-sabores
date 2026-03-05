@@ -19,7 +19,7 @@ const Footer = () => {
                 className="h-12 w-12"
               />
               <div>
-                <h3 className="text-lg font-bold">Oceano de Sabores</h3>
+                <h3 className="text-lg font-bold">Oceano <span className="whitespace-nowrap">de Sabores</span></h3>
                 <p className="text-sm text-gray-300">Confeitaria Artesanal</p>
               </div>
             </div>
