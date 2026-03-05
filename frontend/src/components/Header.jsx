@@ -31,9 +31,8 @@ const Header = () => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
           ? 'bg-white/95 backdrop-blur-md shadow-lg'
-          : 'bg-gradient-to-b from-white/5 via-white/2 to-transparent'
+          : 'bg-white'
       }`}
-      style={!isScrolled ? { height: '140px' } : {}}
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
@@ -77,14 +76,11 @@ const Header = () => {
               rel="noopener noreferrer"
               className="flex items-center space-x-2 text-gray-700 hover:text-[#1a5f7a] transition-colors"
             >
-              {/* WhatsApp Icon - Real logo style with phone in circle */}
-              <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M8.5 14.5c1.5 2 3.5 3.5 5.5 3.5s3.5-1 4.5-2.5" />
-                <path d="M9 9.5c.5-.5 1.5-1 2.5-1s2 .5 2.5 1" />
-                <path d="M14.5 9.5l3-3" />
-                <path d="M9.5 14.5l-3 3" />
-              </svg>
+              <img 
+                src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/7imm2w83_%C3%ADcone%20wpp.png"
+                alt="WhatsApp"
+                className="h-4 w-4"
+              />
               <span className="text-sm font-medium">(21) 96727-1489</span>
             </a>
             <Link to="/contato">
@@ -162,14 +158,11 @@ const Header = () => {
                 rel="noopener noreferrer"
                 className="flex items-center justify-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#1a5f7a]"
               >
-                {/* WhatsApp Icon - Real logo style with phone in circle */}
-                <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx="12" cy="12" r="10" />
-                  <path d="M8.5 14.5c1.5 2 3.5 3.5 5.5 3.5s3.5-1 4.5-2.5" />
-                  <path d="M9 9.5c.5-.5 1.5-1 2.5-1s2 .5 2.5 1" />
-                  <path d="M14.5 9.5l3-3" />
-                  <path d="M9.5 14.5l-3 3" />
-                </svg>
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/7imm2w83_%C3%ADcone%20wpp.png"
+                  alt="WhatsApp"
+                  className="h-4 w-4"
+                />
                 <span className="text-sm font-medium">(21) 96727-1489</span>
               </a>
               <a
