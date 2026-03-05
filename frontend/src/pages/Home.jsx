@@ -143,14 +143,13 @@ const Home = () => {
               const Icon = category.icon;
               return (
                 <Link key={index} to={category.link}>
-                  <Card className="group overflow-hidden border-0 shadow-lg hover:shadow-2xl transition-all duration-500 h-full bg-gradient-to-br from-[#1a5f7a] to-[#0d3b4d]">
+                  <Card className="group overflow-hidden border-0 shadow-lg hover:shadow-2xl transition-all duration-500 h-full">
                     <div className="relative h-64 overflow-hidden">
                       <img
                         src={category.image}
                         alt={category.title}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-40" />
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
 
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#1a5f7a] via-[#1a5f7a]/60 to-transparent" />
                       <div className="absolute top-4 left-4">
                         <div className="w-12 h-12 rounded-full bg-[#d4a747] flex items-center justify-center shadow-lg">
                           <Icon className="h-6 w-6 text-white" />
