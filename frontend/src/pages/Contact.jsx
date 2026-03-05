@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { MapPin, Phone, Mail, Instagram, Clock, Send, CheckCircle2 } from 'lucide-react';
+import { MapPin, MessageCircle, Mail, Instagram, Clock, Send, CheckCircle2 } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
@@ -46,7 +46,7 @@ const Contact = () => {
       color: 'from-blue-500 to-cyan-500'
     },
     {
-      icon: 'whatsapp',
+      icon: MessageCircle,
       title: 'Telefone',
       content: '(21) 96727-1489',
       link: 'https://wa.me/5521967271489',
@@ -125,7 +125,7 @@ const Contact = () => {
               
               <div className="space-y-4">
                 {contactInfo.map((info, index) => {
-                  const Icon = info.icon === 'whatsapp' ? null : info.icon;
+                  const Icon = info.icon;
                   const CardWrapper = info.link ? 'a' : 'div';
                   const cardProps = info.link
                     ? { href: info.link, target: '_blank', rel: 'noopener noreferrer' }
@@ -141,16 +141,7 @@ const Contact = () => {
                         <CardContent className="p-6">
                           <div className="flex items-start space-x-4">
                             <div className={`flex-shrink-0 w-12 h-12 rounded-xl bg-gradient-to-br ${info.color} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-                              {info.icon === 'whatsapp' ? (
-                                <img 
-                                  src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/z3c10okw_%C3%ADcone%20wpp.png"
-                                  alt="WhatsApp"
-                                  className="h-6 w-6"
-                                  style={{ filter: 'brightness(0) saturate(100%) invert(100%)' }}
-                                />
-                              ) : (
-                                <Icon className="h-6 w-6 text-white" />
-                              )}
+                              <Icon className="h-6 w-6 text-white" />
                             </div>
                             <div className="flex-1">
                               <p className="text-sm text-gray-600 mb-1">{info.title}</p>
@@ -191,12 +182,7 @@ const Contact = () => {
             >
               <Card className="border-0 shadow-lg bg-gradient-to-br from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 cursor-pointer transition-all duration-300 hover:scale-105">
                 <CardContent className="p-6 text-center text-white">
-                  <img 
-                    src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/z3c10okw_%C3%ADcone%20wpp.png"
-                    alt="WhatsApp"
-                    className="h-8 w-8 mx-auto mb-3"
-                    style={{ filter: 'brightness(0) saturate(100%) invert(100%)' }}
-                  />
+                  <MessageCircle className="h-8 w-8 mx-auto mb-3" />
                   <h3 className="font-bold text-lg mb-2">Preferência por WhatsApp?</h3>
                   <p className="text-sm text-white/90">
                     Clique aqui para conversar diretamente conosco

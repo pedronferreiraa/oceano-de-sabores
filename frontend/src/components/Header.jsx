@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ShoppingBag, Phone, Instagram } from 'lucide-react';
+import { Menu, X, ShoppingBag, MessageCircle, Instagram } from 'lucide-react';
 import { Button } from './ui/button';
 
 const Header = () => {
@@ -77,12 +77,7 @@ const Header = () => {
               rel="noopener noreferrer"
               className="flex items-center space-x-2 text-gray-700 hover:text-[#1a5f7a] transition-colors"
             >
-              <img 
-                src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/z3c10okw_%C3%ADcone%20wpp.png"
-                alt="WhatsApp"
-                className="h-[1em] w-[1em] inline-block"
-                style={{ filter: 'brightness(0) saturate(100%) invert(45%) sepia(8%) saturate(456%) hue-rotate(169deg) brightness(94%) contrast(87%)' }}
-              />
+              <MessageCircle className="h-4 w-4" />
               <span className="text-sm font-medium">(21) 96727-1489</span>
             </a>
             <Link to="/contato">
@@ -160,12 +155,7 @@ const Header = () => {
                 rel="noopener noreferrer"
                 className="flex items-center justify-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#1a5f7a]"
               >
-                <img 
-                  src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/z3c10okw_%C3%ADcone%20wpp.png"
-                  alt="WhatsApp"
-                  className="h-[1em] w-[1em] inline-block"
-                  style={{ filter: 'brightness(0) saturate(100%) invert(45%) sepia(8%) saturate(456%) hue-rotate(169deg) brightness(94%) contrast(87%)' }}
-                />
+                <MessageCircle className="h-4 w-4" />
                 <span className="text-sm font-medium">(21) 96727-1489</span>
               </a>
               <a

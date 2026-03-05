@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Instagram, Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Instagram, MessageCircle, Mail, MapPin, Clock } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -41,12 +41,7 @@ const Footer = () => {
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#d4a747] flex items-center justify-center transition-all duration-300 hover:scale-110"
               >
-                <img 
-                  src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/z3c10okw_%C3%ADcone%20wpp.png"
-                  alt="WhatsApp"
-                  className="h-5 w-5"
-                  style={{ filter: 'brightness(0) saturate(100%) invert(100%)' }}
-                />
+                <MessageCircle className="h-5 w-5" />
               </a>
               <a
                 href="mailto:contato@oceanodesabores.com.br"
@@ -107,12 +102,7 @@ const Footer = () => {
                 <span className="text-sm text-gray-300">Niterói, RJ</span>
               </li>
               <li className="flex items-start space-x-3">
-                <img 
-                  src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/z3c10okw_%C3%ADcone%20wpp.png"
-                  alt="WhatsApp"
-                  className="h-5 w-5 flex-shrink-0 mt-0.5"
-                  style={{ filter: 'brightness(0) saturate(100%) invert(72%) sepia(78%) saturate(376%) hue-rotate(359deg) brightness(91%) contrast(88%)' }}
-                />
+                <MessageCircle className="h-5 w-5 text-[#d4a747] flex-shrink-0 mt-0.5" />
                 <a
                   href="https://wa.me/5521967271489"
                   className="text-sm text-gray-300 hover:text-[#d4a747] transition-colors"
