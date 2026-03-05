@@ -24,11 +24,11 @@ const Footer = () => {
               </div>
             </div>
             <p className="text-sm text-gray-300 leading-relaxed">
-              Há mais de 10 anos trazendo o melhor da confeitaria artesanal para sua mesa.
+              Trazendo o melhor da confeitaria artesanal para sua mesa.
             </p>
             <div className="flex space-x-3">
               <a
-                href="https://instagram.com/ummardedoces"
+                href="https://instagram.com/umoceanodesabores"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#d4a747] flex items-center justify-center transition-all duration-300 hover:scale-110"
@@ -36,7 +36,7 @@ const Footer = () => {
                 <Instagram className="h-5 w-5" />
               </a>
               <a
-                href="https://wa.me/5521987654321"
+                href="https://wa.me/5521967271489"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#d4a747] flex items-center justify-center transition-all duration-300 hover:scale-110"
@@ -99,15 +99,15 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start space-x-3">
                 <MapPin className="h-5 w-5 text-[#d4a747] flex-shrink-0 mt-0.5" />
-                <span className="text-sm text-gray-300">Rio de Janeiro, RJ</span>
+                <span className="text-sm text-gray-300">Niterói, RJ</span>
               </li>
               <li className="flex items-start space-x-3">
                 <Phone className="h-5 w-5 text-[#d4a747] flex-shrink-0 mt-0.5" />
                 <a
-                  href="https://wa.me/5521987654321"
+                  href="https://wa.me/5521967271489"
                   className="text-sm text-gray-300 hover:text-[#d4a747] transition-colors"
                 >
-                  (21) 98765-4321
+                  (21) 96727-1489
                 </a>
               </li>
               <li className="flex items-start space-x-3">
@@ -122,8 +122,7 @@ const Footer = () => {
               <li className="flex items-start space-x-3">
                 <Clock className="h-5 w-5 text-[#d4a747] flex-shrink-0 mt-0.5" />
                 <div className="text-sm text-gray-300">
-                  <p>Seg-Sex: 8h-18h</p>
-                  <p>Sáb: 9h-14h</p>
+                  <p>Seg-Dom: 09h-18h</p>
                 </div>
               </li>
             </ul>

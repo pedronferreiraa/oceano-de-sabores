@@ -42,14 +42,14 @@ const Contact = () => {
     {
       icon: MapPin,
       title: 'Localização',
-      content: 'Rio de Janeiro, RJ',
+      content: 'Niterói, RJ',
       color: 'from-blue-500 to-cyan-500'
     },
     {
       icon: Phone,
       title: 'Telefone',
-      content: '(21) 98765-4321',
-      link: 'https://wa.me/5521987654321',
+      content: '(21) 96727-1489',
+      link: 'https://wa.me/5521967271489',
       color: 'from-green-500 to-emerald-500'
     },
     {
@@ -62,8 +62,8 @@ const Contact = () => {
     {
       icon: Instagram,
       title: 'Instagram',
-      content: '@ummardedoces',
-      link: 'https://instagram.com/ummardedoces',
+      content: '@umoceanodesabores',
+      link: 'https://instagram.com/umoceanodesabores',
       color: 'from-pink-500 to-rose-500'
     }
   ];
@@ -166,9 +166,7 @@ const Contact = () => {
                   <div className="flex-1">
                     <p className="text-sm text-gray-600 mb-2">Horário de Atendimento</p>
                     <div className="space-y-1 text-sm text-gray-900">
-                      <p className="font-medium">Seg - Sex: 8h às 18h</p>
-                      <p className="font-medium">Sábado: 9h às 14h</p>
-                      <p className="text-gray-600">Domingo: Fechado</p>
+                      <p className="font-medium">Seg - Dom: 09h às 18h</p>
                     </div>
                   </div>
                 </div>
@@ -177,7 +175,7 @@ const Contact = () => {
 
             {/* WhatsApp CTA */}
             <a
-              href="https://wa.me/5521987654321"
+              href="https://wa.me/5521967271489"
               target="_blank"
               rel="noopener noreferrer"
               className="block"

@@ -45,7 +45,7 @@ const ProductCard = ({ product, featured = false }) => {
       </div>
 
       <CardContent className="p-4 space-y-2">
-        <h3 className="font-semibold text-lg text-gray-900 leading-tight group-hover:text-[#1a5f7a] transition-colors">
+        <h3 className="font-semibold text-lg text-[#d4a747] leading-tight group-hover:text-[#c49636] transition-colors">
           {product.name}
         </h3>
         <p className="text-sm text-gray-600 line-clamp-2 leading-relaxed">

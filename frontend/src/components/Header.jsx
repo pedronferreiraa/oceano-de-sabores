@@ -71,13 +71,13 @@ const Header = () => {
           {/* Action Buttons */}
           <div className="hidden lg:flex items-center space-x-3">
             <a
-              href="https://wa.me/5521987654321"
+              href="https://wa.me/5521967271489"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center space-x-2 text-gray-700 hover:text-[#1a5f7a] transition-colors"
             >
               <Phone className="h-4 w-4" />
-              <span className="text-sm font-medium">(21) 98765-4321</span>
+              <span className="text-sm font-medium">(21) 96727-1489</span>
             </a>
             <Link to="/contato">
               <Button className="bg-[#d4a747] hover:bg-[#c49636] text-white shadow-md">
@@ -120,13 +120,13 @@ const Header = () => {
               ))}
               <div className="pt-4 border-t border-gray-200 space-y-3">
                 <a
-                  href="https://wa.me/5521987654321"
+                  href="https://wa.me/5521967271489"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#1a5f7a]"
                 >
                   <Phone className="h-4 w-4" />
-                  <span className="text-sm font-medium">(21) 98765-4321</span>
+                  <span className="text-sm font-medium">(21) 96727-1489</span>
                 </a>
                 <Link
                   to="/contato"

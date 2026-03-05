@@ -4,7 +4,7 @@ export const products = {
   doces: [
     {
       id: 1,
-      name: "Bolo de Casamento Clássico",
+      name: "Bolo Confeitado Clássico",
       category: "doces",
       subcategory: "bolos_confeitados",
       description: "Bolo de 3 andares decorado com flores de açúcar e acabamento em pasta americana. Sabores: baunilha, chocolate ou red velvet.",
@@ -20,7 +20,7 @@ export const products = {
       subcategory: "docinhos_gourmet",
       description: "Brigadeiros artesanais com chocolate belga 70% cacau. Sabores: tradicional, pistache, maracujá e café.",
       price: 4.50,
-      image: "https://images.unsplash.com/photo-1759524322924-2024f209a011",
+      image: "https://images.unsplash.com/photo-1765946024017-3995b2aa99eb",
       featured: true,
       unit: "unidade"
     },
@@ -212,11 +212,22 @@ export const products = {
       image: "https://images.unsplash.com/photo-1565181782289-457ee028de39",
       featured: false,
       unit: "unidade"
+    },
+    {
+      id: 20,
+      name: "Bolinho de Feijoada",
+      category: "salgados",
+      subcategory: "salgadinhos_congelados",
+      description: "Bolinhos crocantes recheados com feijoada completa, bacon e couve refogada. Perfeito para petiscar!",
+      price: 5.50,
+      image: "https://images.unsplash.com/photo-1760304396110-8dc2b644fd05",
+      featured: true,
+      unit: "unidade"
     }
   ],
   tabuas: [
     {
-      id: 20,
+      id: 21,
       name: "Tábua de Frios Clássica",
       category: "tabuas",
       subcategory: "tabuas_frios",
@@ -227,7 +238,7 @@ export const products = {
       unit: "tábua"
     },
     {
-      id: 21,
+      id: 22,
       name: "Tábua de Frios Premium",
       category: "tabuas",
       subcategory: "tabuas_frios",
@@ -238,7 +249,7 @@ export const products = {
       unit: "tábua"
     },
     {
-      id: 22,
+      id: 23,
       name: "Tábua de Queijos e Vinhos",
       category: "tabuas",
       subcategory: "tabuas_frios",
@@ -249,7 +260,7 @@ export const products = {
       unit: "tábua"
     },
     {
-      id: 23,
+      id: 24,
       name: "Tábua Vegetariana Gourmet",
       category: "tabuas",
       subcategory: "tabuas_frios",
@@ -334,14 +345,14 @@ export const galleryImages = [
 
 export const companyInfo = {
   name: "Oceano de Sabores",
-  tagline: "Confeitaria Artesanal & Delícias Gourmet",
-  description: "Há mais de 10 anos trazendo o melhor da confeitaria artesanal para sua mesa. Nossos produtos são feitos com ingredientes selecionados, receitas tradicionais e muito amor. De doces sofisticados a salgados irresistíveis, cada criação é pensada para proporcionar momentos especiais.",
-  phone: "(21) 98765-4321",
-  whatsapp: "5521987654321",
+  tagline: "Um oceano de sabores",
+  description: "Trazendo o melhor da confeitaria artesanal para sua mesa. Nossos produtos são feitos com ingredientes selecionados, receitas tradicionais e muito amor. De doces sofisticados a salgados irresistíveis, cada criação é pensada para proporcionar momentos especiais.",
+  phone: "(21) 96727-1489",
+  whatsapp: "5521967271489",
   email: "contato@oceanodesabores.com.br",
-  instagram: "@ummardedoces",
-  address: "Rio de Janeiro, RJ",
-  workingHours: "Seg-Sex: 8h-18h | Sáb: 9h-14h",
+  instagram: "@umoceanodesabores",
+  address: "Niterói, RJ",
+  workingHours: "Seg-Dom: 09h-18h",
   values: [
     {
       title: "Qualidade Artesanal",

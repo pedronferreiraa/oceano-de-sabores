@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, Sparkles, Heart, Clock, Users, Target } from 'lucide-react';
+import { Award, Sparkles, Heart, Target } from 'lucide-react';
 import { Card, CardContent } from '../components/ui/card';
 import { companyInfo } from '../data/mock';
 
@@ -81,11 +81,10 @@ const About = () => {
                 <div className="space-y-4 text-gray-600 leading-relaxed">
                   <p>
                     O <strong className="text-[#1a5f7a]">Oceano de Sabores</strong> nasceu do amor pela
-                    confeitaria artesanal e do desejo de levar momentos especiais para a mesa das famílias
-                    cariocas.
+                    confeitaria artesanal e do desejo de levar momentos especiais para a mesa das famílias.
                   </p>
                   <p>
-                    Há mais de 10 anos, trabalhamos com dedicação em cada receita, selecionando os melhores
+                    Trabalhamos com dedicação em cada receita, selecionando os melhores
                     ingredientes e preservando técnicas tradicionais que fazem toda a diferença no sabor e na
                     apresentação dos nossos produtos.
                   </p>
@@ -207,17 +206,7 @@ const About = () => {
       {/* Stats Section */}
       <section className="py-16 bg-gradient-to-br from-[#1a5f7a] to-[#0d3b4d] text-white">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
-            <div className="text-center">
-              <Clock className="h-12 w-12 text-[#d4a747] mx-auto mb-4" />
-              <p className="text-4xl font-bold mb-2">10+</p>
-              <p className="text-gray-300">Anos de Tradição</p>
-            </div>
-            <div className="text-center">
-              <Users className="h-12 w-12 text-[#d4a747] mx-auto mb-4" />
-              <p className="text-4xl font-bold mb-2">500+</p>
-              <p className="text-gray-300">Clientes Felizes</p>
-            </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
             <div className="text-center">
               <Award className="h-12 w-12 text-[#d4a747] mx-auto mb-4" />
               <p className="text-4xl font-bold mb-2">100%</p>
@@ -225,8 +214,13 @@ const About = () => {
             </div>
             <div className="text-center">
               <Target className="h-12 w-12 text-[#d4a747] mx-auto mb-4" />
-              <p className="text-4xl font-bold mb-2">1000+</p>
-              <p className="text-gray-300">Eventos Realizados</p>
+              <p className="text-4xl font-bold mb-2">+1000</p>
+              <p className="text-gray-300">Produtos Entregues</p>
+            </div>
+            <div className="text-center col-span-2 md:col-span-1">
+              <Sparkles className="h-12 w-12 text-[#d4a747] mx-auto mb-4" />
+              <p className="text-4xl font-bold mb-2">Premium</p>
+              <p className="text-gray-300">Qualidade Garantida</p>
             </div>
           </div>
         </div>

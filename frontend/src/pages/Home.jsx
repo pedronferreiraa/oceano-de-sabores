@@ -27,7 +27,7 @@ const Home = () => {
       title: 'Salgados & Congelados',
       description: 'Quiches, empadões e salgadinhos para festas',
       icon: UtensilsCrossed,
-      image: 'https://images.unsplash.com/photo-1608855238293-a8853e7f7c98',
+      image: 'https://images.unsplash.com/photo-1760304396110-8dc2b644fd05',
       link: '/produtos?categoria=salgados',
       color: 'from-amber-50 to-orange-50'
     },
@@ -52,7 +52,7 @@ const Home = () => {
             alt="Hero"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-[#1a5f7a]/95 via-[#1a5f7a]/85 to-[#0d3b4d]/95" />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#1a5f7a]/90 via-[#1a5f7a]/80 to-[#0d3b4d]/90" />
           
           {/* Decorative Elements */}
           <div className="absolute top-20 right-20 w-72 h-72 bg-[#d4a747]/20 rounded-full blur-3xl animate-pulse" />
@@ -62,9 +62,19 @@ const Home = () => {
         {/* Content */}
         <div className="relative z-10 container mx-auto px-4 text-center">
           <div className="max-w-4xl mx-auto space-y-8">
-            <div className="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
+            <div className="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
               <Sparkles className="h-4 w-4 text-[#d4a747]" />
-              <span className="text-sm text-white font-medium">Confeitaria Artesanal Premium</span>
+              <span className="text-sm text-white font-medium">Um oceano de sabores</span>
+            </div>
+
+            {/* Seashell Decoration - positioned above "Bem-vindo" */}
+            <div className="relative mb-4">
+              <img
+                src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/81jda67r_Logo%20circular%20oceano%20de%20sabores%20%28sem%20fundo%29"
+                alt="Concha decorativa"
+                className="w-24 h-24 mx-auto opacity-30 blur-[2px] filter"
+                style={{ filter: 'blur(2px) opacity(0.3)' }}
+              />
             </div>
 
             <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight">
@@ -98,18 +108,14 @@ const Home = () => {
             </div>
 
             {/* Trust Indicators */}
-            <div className="grid grid-cols-3 gap-8 pt-12 max-w-2xl mx-auto">
-              <div className="text-center">
-                <p className="text-4xl font-bold text-[#d4a747]">10+</p>
-                <p className="text-sm text-gray-300 mt-1">Anos de Tradição</p>
-              </div>
-              <div className="text-center">
-                <p className="text-4xl font-bold text-[#d4a747]">500+</p>
-                <p className="text-sm text-gray-300 mt-1">Clientes Felizes</p>
-              </div>
+            <div className="grid grid-cols-2 gap-8 pt-12 max-w-2xl mx-auto">
               <div className="text-center">
                 <p className="text-4xl font-bold text-[#d4a747]">100%</p>
                 <p className="text-sm text-gray-300 mt-1">Artesanal</p>
+              </div>
+              <div className="text-center">
+                <p className="text-4xl font-bold text-[#d4a747]">+1000</p>
+                <p className="text-sm text-gray-300 mt-1">Produtos Entregues</p>
               </div>
             </div>
           </div>
@@ -138,26 +144,26 @@ const Home = () => {
               const Icon = category.icon;
               return (
                 <Link key={index} to={category.link}>
-                  <Card className="group overflow-hidden border-0 shadow-lg hover:shadow-2xl transition-all duration-500 h-full">
+                  <Card className="group overflow-hidden border-0 shadow-lg hover:shadow-2xl transition-all duration-500 h-full bg-gradient-to-br from-[#1a5f7a] to-[#0d3b4d]">
                     <div className="relative h-64 overflow-hidden">
                       <img
                         src={category.image}
                         alt={category.title}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-40"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#1a5f7a] via-[#1a5f7a]/60 to-transparent" />
                       <div className="absolute top-4 left-4">
                         <div className="w-12 h-12 rounded-full bg-[#d4a747] flex items-center justify-center shadow-lg">
                           <Icon className="h-6 w-6 text-white" />
                         </div>
                       </div>
                     </div>
-                    <CardContent className="p-6 bg-white">
-                      <h3 className="text-2xl font-bold text-gray-900 mb-2 group-hover:text-[#1a5f7a] transition-colors">
+                    <CardContent className="p-6 bg-gradient-to-br from-[#1a5f7a] to-[#0d3b4d]">
+                      <h3 className="text-2xl font-bold text-white mb-2 group-hover:text-[#d4a747] transition-colors">
                         {category.title}
                       </h3>
-                      <p className="text-gray-600 mb-4">{category.description}</p>
-                      <div className="flex items-center text-[#1a5f7a] font-semibold group-hover:translate-x-2 transition-transform">
+                      <p className="text-gray-200 mb-4">{category.description}</p>
+                      <div className="flex items-center text-[#d4a747] font-semibold group-hover:translate-x-2 transition-transform">
                         Ver produtos
                         <ArrowRight className="ml-2 h-4 w-4" />
                       </div>
@@ -272,7 +278,7 @@ const Home = () => {
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
               </Link>
-              <a href="https://wa.me/5521987654321" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5521967271489" target="_blank" rel="noopener noreferrer">
                 <Button
                   size="lg"
                   variant="outline"
