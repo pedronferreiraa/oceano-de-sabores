@@ -9,37 +9,37 @@ import { products, testimonials, companyInfo } from '../data/mock';
 const Home = () => {
   // Get featured products from each category
   const featuredProducts = [
-    ...products.doces.filter(p => p.featured).slice(0, 2),
-    ...products.salgados.filter(p => p.featured).slice(0, 1),
-    ...products.tabuas.filter(p => p.featured).slice(0, 1)
-  ];
+  ...products.doces.filter((p) => p.featured).slice(0, 2),
+  ...products.salgados.filter((p) => p.featured).slice(0, 1),
+  ...products.tabuas.filter((p) => p.featured).slice(0, 1)];
+
 
   const categories = [
-    {
-      title: 'Doces & Confeitaria',
-      description: 'Bolos confeitados, tortas e docinhos artesanais',
-      icon: Cake,
-      image: 'https://images.unsplash.com/photo-1632681382835-87ad6c0bf9bb',
-      link: '/produtos?categoria=doces',
-      color: 'from-pink-50 to-rose-50'
-    },
-    {
-      title: 'Salgados & Congelados',
-      description: 'Quiches, empadões e salgadinhos para festas',
-      icon: UtensilsCrossed,
-      image: 'https://images.unsplash.com/photo-1760304396110-8dc2b644fd05',
-      link: '/produtos?categoria=salgados',
-      color: 'from-amber-50 to-orange-50'
-    },
-    {
-      title: 'Tábuas de Frios',
-      description: 'Harmonizações especiais com queijos e frios',
-      icon: Wine,
-      image: 'https://images.unsplash.com/photo-1678572823447-45fc146df43c',
-      link: '/produtos?categoria=tabuas',
-      color: 'from-emerald-50 to-teal-50'
-    }
-  ];
+  {
+    title: 'Doces & Confeitaria',
+    description: 'Bolos confeitados, tortas e docinhos artesanais',
+    icon: Cake,
+    image: 'https://images.unsplash.com/photo-1632681382835-87ad6c0bf9bb',
+    link: '/produtos?categoria=doces',
+    color: 'from-pink-50 to-rose-50'
+  },
+  {
+    title: 'Salgados & Congelados',
+    description: 'Quiches, empadões e salgadinhos para festas',
+    icon: UtensilsCrossed,
+    image: 'https://images.unsplash.com/photo-1760304396110-8dc2b644fd05',
+    link: '/produtos?categoria=salgados',
+    color: 'from-amber-50 to-orange-50'
+  },
+  {
+    title: 'Tábuas de Frios',
+    description: 'Harmonizações especiais com queijos e frios',
+    icon: Wine,
+    image: 'https://images.unsplash.com/photo-1678572823447-45fc146df43c',
+    link: '/produtos?categoria=tabuas',
+    color: 'from-emerald-50 to-teal-50'
+  }];
+
 
   return (
     <div className="min-h-screen">
@@ -50,8 +50,8 @@ const Home = () => {
           <img
             src="https://images.unsplash.com/photo-1678572823447-45fc146df43c"
             alt="Hero"
-            className="w-full h-full object-cover"
-          />
+            className="w-full h-full object-cover" />
+
           <div className="absolute inset-0 bg-gradient-to-br from-[#1a5f7a]/90 via-[#1a5f7a]/80 to-[#0d3b4d]/90" />
           
           {/* Decorative Elements */}
@@ -72,8 +72,8 @@ const Home = () => {
               <img
                 src="https://customer-assets.emergentagent.com/job_sabores-premium-2/artifacts/jh91smul_concha%20fundo%20transparente.png"
                 alt="Concha decorativa"
-                className="w-20 h-20 mx-auto opacity-90"
-              />
+                className="w-55 h-52 mx-auto !rounded-none" />
+
             </div>
 
             <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight">
@@ -89,8 +89,8 @@ const Home = () => {
               <Link to="/produtos">
                 <Button
                   size="lg"
-                  className="bg-[#d4a747] hover:bg-[#c49636] text-white px-8 py-6 text-lg shadow-2xl hover:shadow-[#d4a747]/50 transition-all duration-300 hover:scale-105"
-                >
+                  className="bg-[#d4a747] hover:bg-[#c49636] text-white px-8 py-6 text-lg shadow-2xl hover:shadow-[#d4a747]/50 transition-all duration-300 hover:scale-105">
+
                   Explorar Produtos
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
@@ -99,8 +99,8 @@ const Home = () => {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="bg-white/10 backdrop-blur-sm border-2 border-white text-white hover:bg-white hover:text-[#1a5f7a] px-8 py-6 text-lg transition-all duration-300 hover:scale-105"
-                >
+                  className="bg-white/10 backdrop-blur-sm border-2 border-white text-white hover:bg-white hover:text-[#1a5f7a] px-8 py-6 text-lg transition-all duration-300 hover:scale-105">
+
                   Fazer Orçamento
                 </Button>
               </Link>
@@ -148,8 +148,8 @@ const Home = () => {
                       <img
                         src={category.image}
                         alt={category.title}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-40"
-                      />
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-40" />
+
                       <div className="absolute inset-0 bg-gradient-to-t from-[#1a5f7a] via-[#1a5f7a]/60 to-transparent" />
                       <div className="absolute top-4 left-4">
                         <div className="w-12 h-12 rounded-full bg-[#d4a747] flex items-center justify-center shadow-lg">
@@ -168,8 +168,8 @@ const Home = () => {
                       </div>
                     </CardContent>
                   </Card>
-                </Link>
-              );
+                </Link>);
+
             })}
           </div>
         </div>
@@ -192,17 +192,17 @@ const Home = () => {
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {featuredProducts.map((product) => (
-              <ProductCard key={product.id} product={product} featured />
-            ))}
+            {featuredProducts.map((product) =>
+            <ProductCard key={product.id} product={product} featured />
+            )}
           </div>
 
           <div className="text-center mt-12">
             <Link to="/produtos">
               <Button
                 size="lg"
-                className="bg-[#1a5f7a] hover:bg-[#0d3b4d] text-white px-8"
-              >
+                className="bg-[#1a5f7a] hover:bg-[#0d3b4d] text-white px-8">
+
                 Ver Todos os Produtos
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
@@ -229,16 +229,16 @@ const Home = () => {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {testimonials.map((testimonial) => (
-              <Card key={testimonial.id} className="bg-white/10 backdrop-blur-md border-white/20 text-white">
+            {testimonials.map((testimonial) =>
+            <Card key={testimonial.id} className="bg-white/10 backdrop-blur-md border-white/20 text-white">
                 <CardContent className="p-6 space-y-4">
                   <div className="flex space-x-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star
-                        key={i}
-                        className="h-4 w-4 text-[#d4a747] fill-current"
-                      />
-                    ))}
+                    {[...Array(5)].map((_, i) =>
+                  <Star
+                    key={i}
+                    className="h-4 w-4 text-[#d4a747] fill-current" />
+
+                  )}
                   </div>
                   <p className="text-sm leading-relaxed text-gray-100">
                     "{testimonial.text}"
@@ -248,7 +248,7 @@ const Home = () => {
                   </div>
                 </CardContent>
               </Card>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -271,8 +271,8 @@ const Home = () => {
               <Link to="/contato">
                 <Button
                   size="lg"
-                  className="bg-white text-[#1a5f7a] hover:bg-gray-100 px-8 py-6 text-lg shadow-2xl hover:scale-105 transition-all"
-                >
+                  className="bg-white text-[#1a5f7a] hover:bg-gray-100 px-8 py-6 text-lg shadow-2xl hover:scale-105 transition-all">
+
                   Solicitar Orçamento
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
@@ -281,8 +281,8 @@ const Home = () => {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-[#1a5f7a] px-8 py-6 text-lg transition-all hover:scale-105"
-                >
+                  className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-[#1a5f7a] px-8 py-6 text-lg transition-all hover:scale-105">
+
                   WhatsApp
                 </Button>
               </a>
@@ -290,8 +290,8 @@ const Home = () => {
           </div>
         </div>
       </section>
-    </div>
-  );
+    </div>);
+
 };
 
 export default Home;
