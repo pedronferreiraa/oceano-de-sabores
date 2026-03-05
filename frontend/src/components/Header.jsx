@@ -31,7 +31,7 @@ const Header = () => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
           ? 'bg-white/95 backdrop-blur-md shadow-lg'
-          : 'bg-gradient-to-b from-white/8 via-white/4 to-transparent'
+          : 'bg-gradient-to-b from-white/5 via-white/2 to-transparent'
       }`}
       style={!isScrolled ? { height: '140px' } : {}}
     >
@@ -77,9 +77,13 @@ const Header = () => {
               rel="noopener noreferrer"
               className="flex items-center space-x-2 text-gray-700 hover:text-[#1a5f7a] transition-colors"
             >
-              {/* WhatsApp Icon - Minimalist outline */}
-              <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              {/* WhatsApp Icon - Real logo style with phone in circle */}
+              <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8.5 14.5c1.5 2 3.5 3.5 5.5 3.5s3.5-1 4.5-2.5" />
+                <path d="M9 9.5c.5-.5 1.5-1 2.5-1s2 .5 2.5 1" />
+                <path d="M14.5 9.5l3-3" />
+                <path d="M9.5 14.5l-3 3" />
               </svg>
               <span className="text-sm font-medium">(21) 96727-1489</span>
             </a>
@@ -158,9 +162,13 @@ const Header = () => {
                 rel="noopener noreferrer"
                 className="flex items-center justify-center space-x-2 px-4 py-2 text-gray-700 hover:text-[#1a5f7a]"
               >
-                {/* WhatsApp Icon - Minimalist outline */}
-                <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                {/* WhatsApp Icon - Real logo style with phone in circle */}
+                <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M8.5 14.5c1.5 2 3.5 3.5 5.5 3.5s3.5-1 4.5-2.5" />
+                  <path d="M9 9.5c.5-.5 1.5-1 2.5-1s2 .5 2.5 1" />
+                  <path d="M14.5 9.5l3-3" />
+                  <path d="M9.5 14.5l-3 3" />
                 </svg>
                 <span className="text-sm font-medium">(21) 96727-1489</span>
               </a>
