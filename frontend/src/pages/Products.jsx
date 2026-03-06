@@ -4,13 +4,17 @@ import { Cake, UtensilsCrossed, Wine, Filter, X } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Badge } from '../components/ui/badge';
 import ProductCard from '../components/ProductCard';
-import { products, categoryInfo } from '../data/mock';
+import { categoryInfo } from '../data/mock';
+import { fetchProducts } from '../api/products';
 
 const Products = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const [selectedCategory, setSelectedCategory] = useState(searchParams.get('categoria') || 'todos');
   const [selectedSubcategory, setSelectedSubcategory] = useState('todos');
+  const [allProducts, setAllProducts] = useState([]);
   const [filteredProducts, setFilteredProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
 
   const categories = [
     { id: 'todos', name: 'Todos os Produtos', icon: Filter },
@@ -45,24 +49,39 @@ const Products = () => {
   };
 
   useEffect(() => {
+    const load = async () => {
+      try {
+        setLoading(true);
+        setError(null);
+        const products = await fetchProducts();
+        setAllProducts(products);
+      } catch (err) {
+        console.error(err);
+        setError('Não foi possível carregar os produtos.');
+      } finally {
+        setLoading(false);
+      }
+    };
+    load();
+  }, []);
+
+  useEffect(() => {
     filterProducts();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selectedCategory, selectedSubcategory]);
+  }, [selectedCategory, selectedSubcategory, allProducts]);
 
   const filterProducts = () => {
-    let allProducts = [];
-    
-    if (selectedCategory === 'todos') {
-      allProducts = [...products.doces, ...products.salgados, ...products.tabuas];
-    } else {
-      allProducts = products[selectedCategory] || [];
+    let result = [...allProducts];
+
+    if (selectedCategory !== 'todos') {
+      result = result.filter(p => p.category === selectedCategory);
     }
 
     if (selectedSubcategory !== 'todos') {
-      allProducts = allProducts.filter(p => p.subcategory === selectedSubcategory);
+      result = result.filter(p => p.subcategory === selectedSubcategory);
     }
 
-    setFilteredProducts(allProducts);
+    setFilteredProducts(result);
   };
 
   const handleCategoryChange = (categoryId) => {
@@ -184,13 +203,23 @@ const Products = () => {
                   {subcategories[selectedCategory]?.find(s => s.id === selectedSubcategory)?.name}
                 </Badge>
               )}
-              <span className="text-sm text-gray-600">
-                ({filteredProducts.length} {filteredProducts.length === 1 ? 'produto' : 'produtos'})
-              </span>
+              {!loading && (
+                <span className="text-sm text-gray-600">
+                  ({filteredProducts.length} {filteredProducts.length === 1 ? 'produto' : 'produtos'})
+                </span>
+              )}
             </div>
 
             {/* Products Grid */}
-            {filteredProducts.length > 0 ? (
+            {loading ? (
+              <div className="py-16 text-center text-gray-600">
+                Carregando produtos...
+              </div>
+            ) : error ? (
+              <div className="py-16 text-center text-red-600">
+                {error}
+              </div>
+            ) : filteredProducts.length > 0 ? (
               <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
                 {filteredProducts.map((product) => (
                   <ProductCard key={product.id} product={product} featured={product.featured} />

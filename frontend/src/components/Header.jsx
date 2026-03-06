@@ -17,11 +17,12 @@ const Header = () => {
   }, []);
 
   const navigation = [
-    { name: 'Início', path: '/' },
-    { name: 'Produtos', path: '/produtos' },
-    { name: 'Galeria', path: '/galeria' },
-    { name: 'Sobre', path: '/sobre' },
-    { name: 'Contato', path: '/contato' }
+  { name: 'Início', path: '/' },
+  { name: 'Produtos', path: '/produtos' },
+  { name: 'Galeria', path: '/galeria' },
+  { name: 'Sobre', path: '/sobre' },
+  { name: 'Contato', path: '/contato' },
+  { name: 'Admin', path: '/admin' }
   ];
 
   const isActive = (path) => location.pathname === path;

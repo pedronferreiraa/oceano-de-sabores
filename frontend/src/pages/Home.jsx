@@ -1,17 +1,37 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Cake, UtensilsCrossed, Wine, Star, ChevronRight, Sparkles } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Card, CardContent } from '../components/ui/card';
 import ProductCard from '../components/ProductCard';
-import { products, testimonials, companyInfo } from '../data/mock';
+import { testimonials, companyInfo } from '../data/mock';
+import { fetchProducts } from '../api/products';
 
 const Home = () => {
-  // Get featured products from each category
-  const featuredProducts = [
-  ...products.doces.filter((p) => p.featured).slice(0, 2),
-  ...products.salgados.filter((p) => p.featured).slice(0, 1),
-  ...products.tabuas.filter((p) => p.featured).slice(0, 1)];
+  const [featuredProducts, setFeaturedProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const load = async () => {
+      try {
+        setLoading(true);
+        const all = await fetchProducts();
+
+        const doces = all.filter((p) => p.category === 'doces' && p.featured).slice(0, 2);
+        const salgados = all.filter((p) => p.category === 'salgados' && p.featured).slice(0, 1);
+        const tabuas = all.filter((p) => p.category === 'tabuas' && p.featured).slice(0, 1);
+
+        setFeaturedProducts([...doces, ...salgados, ...tabuas]);
+      } catch (err) {
+        console.error('Erro ao carregar produtos em destaque', err);
+        setFeaturedProducts([]);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    load();
+  }, []);
 
 
   const categories = [
@@ -191,8 +211,18 @@ const Home = () => {
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {featuredProducts.map((product) =>
-            <ProductCard key={product.id} product={product} featured />
+            {loading ? (
+              <p className="col-span-full text-center text-gray-600">
+                Carregando produtos em destaque...
+              </p>
+            ) : featuredProducts.length === 0 ? (
+              <p className="col-span-full text-center text-gray-600">
+                Nenhum produto em destaque disponível no momento.
+              </p>
+            ) : (
+              featuredProducts.map((product) => (
+                <ProductCard key={product.id} product={product} featured />
+              ))
             )}
           </div>
 
