@@ -1,2 +1,13 @@
-[]
-
+[
+  {
+    "id": "1772761801434",
+    "name": "Test Product",
+    "category": "Doces",
+    "subcategory": "Brigadeiros",
+    "description": "A delicious test product",
+    "price": 10.5,
+    "image": "",
+    "featured": false,
+    "unit": "unidade"
+  }
+]
