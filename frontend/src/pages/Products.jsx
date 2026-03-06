@@ -54,6 +54,7 @@ const Products = () => {
         setLoading(true);
         setError(null);
         const products = await fetchProducts();
+        console.log("PRODUTOS API:", products);
         setAllProducts(products);
       } catch (err) {
         console.error(err);

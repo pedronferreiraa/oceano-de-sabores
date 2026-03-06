@@ -12,12 +12,12 @@
   },
   {
     "id": "2",
-    "name": "Empadão de Frango com Requeijão",
+    "name": "Bolinho de Camarão com Catupiry",
     "category": "salgados",
-    "subcategory": "empadao",
-    "description": "Massa podre que derrete na boca com recheio suculento de frango e requeijão cremoso.",
+    "subcategory": "camarão",
+    "description": "Dois suculentos camarões envolvidos em catupiry original, uma explosão de sabor.",
     "price": 65.0,
-    "image": "https://images.unsplash.com/photo-1612195583950-b8fd34c87093",
+    "image": "https://images.unsplash.com/photo-1750680229991-726754d4d58b?q=80&w=654&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "featured": true,
     "unit": "unidade"
   },
@@ -28,19 +28,19 @@
     "subcategory": "tabuas_frios",
     "description": "Seleção especial de queijos finos, charcutaria artesanal, frutas sazonais e antepastos.",
     "price": 145.0,
-    "image": "https://images.unsplash.com/photo-1631451095765-2c9413231450",
+    "image": "https://images.unsplash.com/photo-1678572823447-45fc146df43c?w=800",
     "featured": true,
     "unit": "tábua"
   },
   {
     "id": "4",
-    "name": "Brigadeiro Gourmet ao Leite",
+    "name": "Brigadeiro Gourmet",
     "category": "doces",
     "subcategory": "docinhos_gourmet",
-    "description": "Clássico brasileiro feito com chocolate nobre e granulado de puro chocolate.",
+    "description": "Brigadeiro clássico brasileiro feito com chocolate nobre e granulado gourmet.",
     "price": 4.5,
     "image": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32",
-    "featured": false,
+    "featured": true,
     "unit": "unidade"
   }
 ]
