@@ -1,12 +1,45 @@
 [
   {
-    "id": "1772761801434",
-    "name": "Test Product",
-    "category": "Doces",
-    "subcategory": "Brigadeiros",
-    "description": "A delicious test product",
-    "price": 10.5,
-    "image": "",
+    "id": "1",
+    "name": "Bolo de Chocolate Belga",
+    "category": "doces",
+    "subcategory": "bolos_confeitados",
+    "description": "Bolo artesanal com camadas de chocolate belga 70% cacau e recheio cremoso.",
+    "price": 85.0,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587",
+    "featured": true,
+    "unit": "unidade"
+  },
+  {
+    "id": "2",
+    "name": "Empadão de Frango com Requeijão",
+    "category": "salgados",
+    "subcategory": "empadao",
+    "description": "Massa podre que derrete na boca com recheio suculento de frango e requeijão cremoso.",
+    "price": 65.0,
+    "image": "https://images.unsplash.com/photo-1612195583950-b8fd34c87093",
+    "featured": true,
+    "unit": "unidade"
+  },
+  {
+    "id": "3",
+    "name": "Tábua Oceano Premium",
+    "category": "tabuas",
+    "subcategory": "tabuas_frios",
+    "description": "Seleção especial de queijos finos, charcutaria artesanal, frutas sazonais e antepastos.",
+    "price": 145.0,
+    "image": "https://images.unsplash.com/photo-1631451095765-2c9413231450",
+    "featured": true,
+    "unit": "tábua"
+  },
+  {
+    "id": "4",
+    "name": "Brigadeiro Gourmet ao Leite",
+    "category": "doces",
+    "subcategory": "docinhos_gourmet",
+    "description": "Clássico brasileiro feito com chocolate nobre e granulado de puro chocolate.",
+    "price": 4.5,
+    "image": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32",
     "featured": false,
     "unit": "unidade"
   }
